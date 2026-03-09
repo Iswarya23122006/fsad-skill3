@@ -5,7 +5,7 @@
 <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
 <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/fsad</property>
 <property name="hibernate.connection.username">root</property>
-<property name="hibernate.connection.password">Ramya@123</property>
+<property name="hibernate.connection.password">151923</property>
 <mapping resource="Employee.hbm.xml"/>
 </session-factory>
 </hibernate-configuration>
